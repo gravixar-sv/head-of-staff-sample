@@ -68,7 +68,18 @@ export function makeApprover({ mode, log, outDir }) {
     console.log("No terminal to ask in, so sends are queued for approval instead.");
   }
 
-  return async (toolName, input) => {
+  // The Head of Staff may ask to send several messages at once. A person
+  // answers them one at a time, so each request waits for the one before it.
+  let line = Promise.resolve();
+  const oneAtATime = (fn) => {
+    const turn = line.then(fn);
+    line = turn.catch(() => {});
+    return turn;
+  };
+
+  return (toolName, input) => oneAtATime(() => decide(toolName, input));
+
+  async function decide(toolName, input) {
     if (toolName !== SEND_TOOL) {
       log({ event: "approval", tool: toolName, decision: "refused", by: "policy", reason: "not an approvable tool" });
       return { behavior: "deny", message: `${toolName} is not available in this run.` };
@@ -96,5 +107,5 @@ export function makeApprover({ mode, log, outDir }) {
     return yes
       ? { behavior: "allow", updatedInput: input }
       : { behavior: "deny", message: "The broker declined to send this message. Do not retry or reword it; record it as declined." };
-  };
+  }
 }

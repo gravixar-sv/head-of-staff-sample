@@ -15,6 +15,13 @@ import { makeCrmServer } from "./crm-server.mjs";
 import { HEAD_OF_STAFF, AGENTS } from "./agents.mjs";
 import { makeLog, makeHooks, makeApprover, SEND_TOOL } from "./guardrails.mjs";
 
+// The SDK warns that pre-approved tools skip canUseTool. Here that is the
+// design: reads and hand-offs are pre-approved, and only send_followup asks.
+process.removeAllListeners("warning");
+process.on("warning", (w) => {
+  if (w.code !== "CLAUDE_SDK_CAN_USE_TOOL_SHADOWED") console.warn(w);
+});
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const arg = (name, fallback) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split("=")[1] ?? fallback;
 
