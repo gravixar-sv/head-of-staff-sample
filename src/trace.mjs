@@ -62,12 +62,23 @@ for (const a of approvals) say(`- ${a.deal_id ?? a.tool}: **${a.decision}** by $
 
 const usage = events.filter((e) => e.event === "specialist_usage" && e.usage);
 if (usage.length) {
+  // A specialist's task id is the agent id its start event carried.
+  const nameOf = Object.fromEntries(events.filter((e) => e.event === "specialist_start").map((e) => [e.agent_id, e.agent]));
   say();
   say(`## Specialist work`);
   say();
-  say(`| Task | Status | Tokens | Tool calls | Time |`);
+  say(`| Specialist | Status | Tokens | Tool calls | Time |`);
   say(`|---|---|---|---|---|`);
-  for (const u of usage) say(`| ${u.task_id} | ${u.status} | ${u.usage.total_tokens} | ${u.usage.tool_uses} | ${(u.usage.duration_ms / 1000).toFixed(1)}s |`);
+  for (const u of usage) {
+    say(`| ${nameOf[u.task_id] ?? u.task_id} | ${u.status} | ${u.usage.total_tokens} | ${u.usage.tool_uses} | ${(u.usage.duration_ms / 1000).toFixed(1)}s |`);
+  }
+}
+
+// Time spent waiting for a person: from each send request to its decision.
+let waitMs = 0;
+for (const a of approvals) {
+  const asked = events.filter((e) => e.event === "tool_call" && e.tool?.endsWith("send_followup") && e.input?.deal_id === a.deal_id && e.t <= a.t).pop();
+  if (asked) waitMs += Date.parse(a.t) - Date.parse(asked.t);
 }
 
 say();
@@ -80,7 +91,8 @@ for (const [model, m] of Object.entries(end.models ?? {})) {
 }
 say();
 say(
-  `Result: \`${end.subtype}\` · ${end.num_turns} of ${start.max_turns} turns · ${(end.duration_ms / 1000).toFixed(1)} s · ` +
+  `Result: \`${end.subtype}\` · ${end.num_turns} of ${start.max_turns} turns · ${(end.duration_ms / 1000).toFixed(1)} s in all, ` +
+    `of which ${(waitMs / 1000).toFixed(1)} s waiting for a person to approve · ` +
     `$${(end.total_cost_usd ?? 0).toFixed(4)} of the $${start.budget_usd} budget`,
 );
 say();
