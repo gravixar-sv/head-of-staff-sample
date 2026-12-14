@@ -5,8 +5,10 @@
 //
 // Limits on every run: a turn cap for the Head of Staff and for each specialist,
 // a dollar budget for the whole run, and no tools beyond the ones listed here.
-// The run reads nothing from the machine's own Claude set-up: only this
-// repo's .claude folder (the Skill) is loaded.
+// The run loads this repo's project settings (the Skill) and its own MCP
+// server. The machine's user settings, CLAUDE.md, connectors and custom
+// skills stay out. Claude Code's built-in skills and agents are still listed
+// at start-up; the hand-off guard refuses the built-in agents.
 
 import { query } from "@anthropic-ai/claude-agent-sdk";
 import { fileURLToPath } from "node:url";
@@ -37,7 +39,7 @@ const crm = makeCrmServer({ root: ROOT, outDir: OUT });
 
 const options = {
   cwd: ROOT,
-  settingSources: ["project"], // this repo's .claude only; nothing from the user's own set-up
+  settingSources: ["project"], // this repo's .claude only, not the user's own settings
   strictMcpConfig: true, // no MCP servers except the ones below
   systemPrompt: HEAD_OF_STAFF,
   model: "sonnet",

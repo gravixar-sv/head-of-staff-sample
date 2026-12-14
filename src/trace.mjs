@@ -6,12 +6,23 @@
 // Prints markdown: who did what and when, every approval decision, and the
 // cost by model. Everything comes from the log; nothing is added.
 
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const file = process.argv[2] ?? join(ROOT, "logs", readdirSync(join(ROOT, "logs")).filter((f) => f.endsWith(".jsonl")).sort().pop());
+
+// The newest log in logs/; on a fresh clone with no runs yet, the newest saved run in runs/.
+function newestLog() {
+  const logs = join(ROOT, "logs");
+  if (existsSync(logs)) {
+    const files = readdirSync(logs).filter((f) => f.endsWith(".jsonl")).sort();
+    if (files.length) return join(logs, files.pop());
+  }
+  const runs = readdirSync(join(ROOT, "runs")).sort();
+  return join(ROOT, "runs", runs.pop(), "activity-log.jsonl");
+}
+const file = process.argv[2] ?? newestLog();
 const events = readFileSync(file, "utf8").trim().split("\n").map((l) => JSON.parse(l));
 
 const t0 = Date.parse(events[0].t);

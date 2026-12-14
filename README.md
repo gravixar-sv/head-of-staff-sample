@@ -31,7 +31,7 @@ The sample pipeline has eight deals. They were chosen to test judgement, not jus
 
 What happened:
 - **The plan.** The Head of Staff handed the pipeline to the analyst, then drafted five follow-ups in parallel and had each one checked.
-- **One rewrite.** One draft (D-105) failed the compliance check, went back to the writer once and passed on the second check.
+- **One rewrite.** After the compliance check, one draft (D-105) went back to the writer for one rewrite and was checked again before it was sent.
 - **Approvals.** Each of the five sends waited for my yes, and I approved all five.
 - **What it left alone.** It did not message the client whose loan was declined; it put him on the broker's call list. It did not chase the client contacted on Friday.
 - **Cost.** 20 of 40 turns and $0.50 of the $2 budget (the SDK's estimate). The agents' work took about 98 seconds; the rest of the 10 minutes was the run waiting for me to approve.
@@ -43,11 +43,11 @@ An earlier test run, with no one approving, caught two mistakes in the sample be
 | Guardrail | How |
 |---|---|
 | A person approves every client message | `send_followup` has the `always_ask` policy, so every call goes to the approval step. On a run with no one at the keyboard, it is queued in `out/pending-approvals.json` and nothing is sent. |
-| Specialists only do their own job | Each one gets only the tools it needs. None of them can send, and none has file, shell or web access. A hand-off to any other agent is refused by a hook. |
+| Specialists only do their own job | Each one gets only the tools it needs. None of them can send, and none has file, shell or web access. A hook refuses a hand-off to any other agent; it didn't have to fire in the run below. |
 | Rules come from the brokerage | `data/compliance-rules.md` is a placeholder. In a real deployment the compliance team owns that file, and the checker applies it without adding rules. |
 | Runs can't run away | Every run has a turn cap for the Head of Staff and each specialist, plus a dollar budget (`maxBudgetUsd`). |
 | Everything is logged | Each hand-off, tool call, approval and the cost by model go to a JSON-lines log. `npm run trace` turns a log into a readable report. |
-| Nothing leaks in | The run loads only this repo's `.claude` folder (the Skill) and only its own MCP server, never the machine's own Claude set-up. |
+| Nothing leaks in | The run loads this repo's `.claude` folder (the Skill) and its own MCP server only. The machine's own settings, CLAUDE.md, connectors and custom skills stay out. Claude Code's built-in skills and agents are still listed at start-up, as the log's first line shows. |
 
 ## Run it
 
