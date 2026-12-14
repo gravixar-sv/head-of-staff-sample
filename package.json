@@ -1,0 +1,20 @@
+{
+  "name": "head-of-staff-sample",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sample Head of Staff agent for a loan brokerage, on made-up data: an orchestrator, three specialist sub-agents, a Skill, a CRM MCP server, approval before any send, turn and budget caps, and an activity log. Claude Agent SDK.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/run.mjs",
+    "queue": "node src/run.mjs --approve=queue",
+    "trace": "node src/trace.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.346",
+    "zod": "^4.6.7"
+  }
+}
