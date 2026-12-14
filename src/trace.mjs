@@ -35,11 +35,11 @@ for (const e of events) {
   if (e.event === "tool_call" && (e.tool === "Agent" || e.tool === "Task")) {
     say(`| ${at(e)} | ${e.agent} | hands to **${e.input?.to}**: ${e.input?.task ?? ""} |`);
   } else if (e.event === "tool_call") {
-    const detail = e.tool.endsWith("send_followup")
-      ? `${e.input.deal_id} by ${e.input.channel} (${e.input.body_chars} characters)`
-      : e.tool === "Skill" ? `uses Skill ${e.input?.skill}`
-      : JSON.stringify(e.input ?? {}) === "{}" ? "" : JSON.stringify(e.input);
-    say(`| ${at(e)} | ${e.agent} | ${short(e.tool)} ${detail} |`);
+    const what = e.tool.endsWith("send_followup")
+      ? `${short(e.tool)} ${e.input.deal_id} by ${e.input.channel} (${e.input.body_chars} characters)`
+      : e.tool === "Skill" ? `uses the ${e.input?.skill} Skill`
+      : `${short(e.tool)}${JSON.stringify(e.input ?? {}) === "{}" ? "" : ` ${JSON.stringify(e.input)}`}`;
+    say(`| ${at(e)} | ${e.agent} | ${what} |`);
   } else if (e.event === "specialist_start") {
     say(`| ${at(e)} | ${e.agent} | starts |`);
   } else if (e.event === "specialist_stop") {
