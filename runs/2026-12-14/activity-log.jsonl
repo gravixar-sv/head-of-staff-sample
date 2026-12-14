@@ -1,0 +1,139 @@
+{"t":"2026-12-14T10:42:19.196Z","event":"run_start","approve":"ask","max_turns":40,"budget_usd":2,"specialists":["pipeline-analyst","follow-up-writer","compliance-checker"]}
+{"t":"2026-12-14T10:42:19.981Z","event":"init","model":"claude-sonnet-5-5","tools":["Task","Skill","mcp__crm__get_deal","mcp__crm__get_message_rules","mcp__crm__list_deals","mcp__crm__save_briefing","mcp__crm__send_followup"],"mcp_servers":[{"name":"crm","status":"connected","source":"sdk"}],"skills":["broker-follow-up","deep-research","design","design-sync","dataviz","update-config","verify","debug","code-review","simplify","batch","fewer-permission-prompts","doctor","claude-approvals","loop","schedule","send-to-project","claude-api","workflow-authoring","run","run-skill-generator","plugin-authoring"],"agents":["claude","compliance-checker","Explore","follow-up-writer","general-purpose","pipeline-analyst","Plan","statusline-setup","web-fetch"]}
+{"t":"2026-12-14T10:42:22.463Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"pipeline-analyst","task":"Analyze pipeline for today"},"id":"toolu_01V1ym77CxNwMgqdaPRygTgz"}
+{"t":"2026-12-14T10:42:22.471Z","event":"specialist_start","agent":"pipeline-analyst","agent_id":"aaba71a0da9fb87ed"}
+{"t":"2026-12-14T10:42:23.837Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__list_deals","input":{},"id":"toolu_01CuLZ61ziCNhdPp6vq4JxDP"}
+{"t":"2026-12-14T10:42:23.850Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__list_deals","id":"toolu_01CuLZ61ziCNhdPp6vq4JxDP"}
+{"t":"2026-12-14T10:42:25.092Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","input":{"id":"D-101"},"id":"toolu_01VZkEwBQLNy9wQTPJnJuPPw"}
+{"t":"2026-12-14T10:42:25.099Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","id":"toolu_01VZkEwBQLNy9wQTPJnJuPPw"}
+{"t":"2026-12-14T10:42:25.222Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","input":{"id":"D-102"},"id":"toolu_016v6ptaDN7bMhzUvSYRq1iD"}
+{"t":"2026-12-14T10:42:25.227Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","id":"toolu_016v6ptaDN7bMhzUvSYRq1iD"}
+{"t":"2026-12-14T10:42:25.345Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","input":{"id":"D-103"},"id":"toolu_01LJMSQyYaK7zxDosnMwf3q1"}
+{"t":"2026-12-14T10:42:25.351Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","id":"toolu_01LJMSQyYaK7zxDosnMwf3q1"}
+{"t":"2026-12-14T10:42:25.490Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","input":{"id":"D-104"},"id":"toolu_01SBNa5pr6nd9jVGV5tzSh2H"}
+{"t":"2026-12-14T10:42:25.496Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","id":"toolu_01SBNa5pr6nd9jVGV5tzSh2H"}
+{"t":"2026-12-14T10:42:25.643Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","input":{"id":"D-105"},"id":"toolu_01UQWvmj1rwSQuqhurqdwhfA"}
+{"t":"2026-12-14T10:42:25.649Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","id":"toolu_01UQWvmj1rwSQuqhurqdwhfA"}
+{"t":"2026-12-14T10:42:25.878Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","input":{"id":"D-106"},"id":"toolu_019BF78TQHAZfEpERY6FbofD"}
+{"t":"2026-12-14T10:42:25.884Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","id":"toolu_019BF78TQHAZfEpERY6FbofD"}
+{"t":"2026-12-14T10:42:25.919Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","input":{"id":"D-107"},"id":"toolu_01FKgCXY3Cv3rSP29At1ooqH"}
+{"t":"2026-12-14T10:42:25.925Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","id":"toolu_01FKgCXY3Cv3rSP29At1ooqH"}
+{"t":"2026-12-14T10:42:26.028Z","event":"tool_call","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","input":{"id":"D-108"},"id":"toolu_01MZcwbEZt9MTRdeqWVwK1xG"}
+{"t":"2026-12-14T10:42:26.034Z","event":"tool_done","agent":"pipeline-analyst","tool":"mcp__crm__get_deal","id":"toolu_01MZcwbEZt9MTRdeqWVwK1xG"}
+{"t":"2026-12-14T10:42:48.806Z","event":"specialist_stop","agent":"pipeline-analyst","agent_id":"aaba71a0da9fb87ed"}
+{"t":"2026-12-14T10:42:48.831Z","event":"specialist_usage","task_id":"aaba71a0da9fb87ed","status":"completed","usage":{"total_tokens":15024,"tool_uses":9,"duration_ms":26363}}
+{"t":"2026-12-14T10:42:48.834Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01V1ym77CxNwMgqdaPRygTgz"}
+{"t":"2026-12-14T10:42:51.932Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"follow-up-writer","task":"Draft D-108 follow-up"},"id":"toolu_012SLaKomJcU5chrhQRcS9Sg"}
+{"t":"2026-12-14T10:42:51.940Z","event":"specialist_start","agent":"follow-up-writer","agent_id":"ac98e3485e749eb1c"}
+{"t":"2026-12-14T10:42:53.040Z","event":"tool_call","agent":"follow-up-writer","tool":"mcp__crm__get_deal","input":{"id":"D-108"},"id":"toolu_01RLHqpdvgNwQuR8qirpTSxt"}
+{"t":"2026-12-14T10:42:53.051Z","event":"tool_done","agent":"follow-up-writer","tool":"mcp__crm__get_deal","id":"toolu_01RLHqpdvgNwQuR8qirpTSxt"}
+{"t":"2026-12-14T10:42:53.281Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"follow-up-writer","task":"Draft D-103 follow-up"},"id":"toolu_01RuCB2ukNHeknKkJ71bUfTe"}
+{"t":"2026-12-14T10:42:53.288Z","event":"specialist_start","agent":"follow-up-writer","agent_id":"acd7a0f16a7749707"}
+{"t":"2026-12-14T10:42:54.427Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"follow-up-writer","task":"Draft D-102 follow-up"},"id":"toolu_01PkYH6nKGjVPzxuBXQqQ65T"}
+{"t":"2026-12-14T10:42:54.433Z","event":"specialist_start","agent":"follow-up-writer","agent_id":"a08d3ae2cf1b18f78"}
+{"t":"2026-12-14T10:42:54.509Z","event":"tool_call","agent":"follow-up-writer","tool":"mcp__crm__get_deal","input":{"id":"D-103"},"id":"toolu_0134XM4rWtcgMqfa5N4vx6z5"}
+{"t":"2026-12-14T10:42:54.519Z","event":"tool_done","agent":"follow-up-writer","tool":"mcp__crm__get_deal","id":"toolu_0134XM4rWtcgMqfa5N4vx6z5"}
+{"t":"2026-12-14T10:42:55.557Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"follow-up-writer","task":"Draft D-101 follow-up"},"id":"toolu_01XJXL2qyeyYB1t5MuTSe9zM"}
+{"t":"2026-12-14T10:42:55.564Z","event":"specialist_start","agent":"follow-up-writer","agent_id":"ace670c6a57db7283"}
+{"t":"2026-12-14T10:42:55.685Z","event":"tool_call","agent":"follow-up-writer","tool":"mcp__crm__get_deal","input":{"id":"D-102"},"id":"toolu_014oCWqm44rcSpEC6okAJYev"}
+{"t":"2026-12-14T10:42:55.693Z","event":"tool_done","agent":"follow-up-writer","tool":"mcp__crm__get_deal","id":"toolu_014oCWqm44rcSpEC6okAJYev"}
+{"t":"2026-12-14T10:42:56.747Z","event":"tool_call","agent":"follow-up-writer","tool":"mcp__crm__get_deal","input":{"id":"D-101"},"id":"toolu_01UhLDECAwXvnoXk9Qysjgse"}
+{"t":"2026-12-14T10:42:56.752Z","event":"tool_done","agent":"follow-up-writer","tool":"mcp__crm__get_deal","id":"toolu_01UhLDECAwXvnoXk9Qysjgse"}
+{"t":"2026-12-14T10:42:57.269Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"follow-up-writer","task":"Draft D-105 follow-up"},"id":"toolu_019KKSnf3kiKNqf1MAURsTYB"}
+{"t":"2026-12-14T10:42:57.276Z","event":"specialist_start","agent":"follow-up-writer","agent_id":"a8299f632487c0481"}
+{"t":"2026-12-14T10:42:57.413Z","event":"specialist_stop","agent":"follow-up-writer","agent_id":"acd7a0f16a7749707"}
+{"t":"2026-12-14T10:42:57.417Z","event":"specialist_usage","task_id":"acd7a0f16a7749707","status":"completed","usage":{"total_tokens":10508,"tool_uses":1,"duration_ms":4134}}
+{"t":"2026-12-14T10:42:57.421Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01RuCB2ukNHeknKkJ71bUfTe"}
+{"t":"2026-12-14T10:42:58.397Z","event":"tool_call","agent":"follow-up-writer","tool":"mcp__crm__get_deal","input":{"id":"D-105"},"id":"toolu_01UmmwN3yaaU2RJMt251sj9v"}
+{"t":"2026-12-14T10:42:58.407Z","event":"tool_done","agent":"follow-up-writer","tool":"mcp__crm__get_deal","id":"toolu_01UmmwN3yaaU2RJMt251sj9v"}
+{"t":"2026-12-14T10:42:59.906Z","event":"specialist_stop","agent":"follow-up-writer","agent_id":"a08d3ae2cf1b18f78"}
+{"t":"2026-12-14T10:42:59.910Z","event":"specialist_usage","task_id":"a08d3ae2cf1b18f78","status":"completed","usage":{"total_tokens":10634,"tool_uses":1,"duration_ms":5480}}
+{"t":"2026-12-14T10:42:59.912Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01PkYH6nKGjVPzxuBXQqQ65T"}
+{"t":"2026-12-14T10:43:02.473Z","event":"specialist_stop","agent":"follow-up-writer","agent_id":"a8299f632487c0481"}
+{"t":"2026-12-14T10:43:02.478Z","event":"specialist_usage","task_id":"a8299f632487c0481","status":"completed","usage":{"total_tokens":10559,"tool_uses":1,"duration_ms":5204}}
+{"t":"2026-12-14T10:43:02.480Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_019KKSnf3kiKNqf1MAURsTYB"}
+{"t":"2026-12-14T10:43:03.055Z","event":"specialist_stop","agent":"follow-up-writer","agent_id":"ace670c6a57db7283"}
+{"t":"2026-12-14T10:43:03.059Z","event":"specialist_usage","task_id":"ace670c6a57db7283","status":"completed","usage":{"total_tokens":10770,"tool_uses":1,"duration_ms":7498}}
+{"t":"2026-12-14T10:43:03.060Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01XJXL2qyeyYB1t5MuTSe9zM"}
+{"t":"2026-12-14T10:43:04.040Z","event":"specialist_stop","agent":"follow-up-writer","agent_id":"ac98e3485e749eb1c"}
+{"t":"2026-12-14T10:43:04.043Z","event":"specialist_usage","task_id":"ac98e3485e749eb1c","status":"completed","usage":{"total_tokens":11650,"tool_uses":1,"duration_ms":12109}}
+{"t":"2026-12-14T10:43:04.045Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_012SLaKomJcU5chrhQRcS9Sg"}
+{"t":"2026-12-14T10:43:06.572Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"compliance-checker","task":"Check D-108 draft"},"id":"toolu_01X58Qk6AYmDmD2mJz2qwmR3"}
+{"t":"2026-12-14T10:43:06.589Z","event":"specialist_start","agent":"compliance-checker","agent_id":"a5ed40c7a65837112"}
+{"t":"2026-12-14T10:43:07.642Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","input":{},"id":"toolu_01N8zN355yo4a7owtFd6JS9L"}
+{"t":"2026-12-14T10:43:07.648Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","id":"toolu_01N8zN355yo4a7owtFd6JS9L"}
+{"t":"2026-12-14T10:43:07.793Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_deal","input":{"id":"D-108"},"id":"toolu_01UQBrZayw2yM3PDwKEKYepL"}
+{"t":"2026-12-14T10:43:07.797Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_deal","id":"toolu_01UQBrZayw2yM3PDwKEKYepL"}
+{"t":"2026-12-14T10:43:08.225Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"compliance-checker","task":"Check D-103 draft"},"id":"toolu_01SLpcZ4pj4xiFj3K8ouR8Ao"}
+{"t":"2026-12-14T10:43:08.230Z","event":"specialist_start","agent":"compliance-checker","agent_id":"a63a45ef60e34cba7"}
+{"t":"2026-12-14T10:43:09.261Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","input":{},"id":"toolu_01Db9KqcuVD5FNjBSaddx6kY"}
+{"t":"2026-12-14T10:43:09.268Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","id":"toolu_01Db9KqcuVD5FNjBSaddx6kY"}
+{"t":"2026-12-14T10:43:09.389Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_deal","input":{"id":"D-103"},"id":"toolu_01WBrKh1mWWKkRk8LAfV84iT"}
+{"t":"2026-12-14T10:43:09.400Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_deal","id":"toolu_01WBrKh1mWWKkRk8LAfV84iT"}
+{"t":"2026-12-14T10:43:09.568Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"compliance-checker","task":"Check D-102 draft"},"id":"toolu_01RXcc89rD6DE2kbMHtntHYf"}
+{"t":"2026-12-14T10:43:09.576Z","event":"specialist_start","agent":"compliance-checker","agent_id":"a5e8198d7470226b0"}
+{"t":"2026-12-14T10:43:10.712Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","input":{},"id":"toolu_01V8iofZWSb74eatcZ9X9ZYP"}
+{"t":"2026-12-14T10:43:10.720Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","id":"toolu_01V8iofZWSb74eatcZ9X9ZYP"}
+{"t":"2026-12-14T10:43:10.790Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_deal","input":{"id":"D-102"},"id":"toolu_01YMKfZmRJ2hZ6Fdqmc61Yxy"}
+{"t":"2026-12-14T10:43:10.796Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_deal","id":"toolu_01YMKfZmRJ2hZ6Fdqmc61Yxy"}
+{"t":"2026-12-14T10:43:11.022Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"compliance-checker","task":"Check D-101 draft"},"id":"toolu_01Fff5tcMu9ZTjsM3CaAcR5v"}
+{"t":"2026-12-14T10:43:11.026Z","event":"specialist_start","agent":"compliance-checker","agent_id":"a2739e839c0bbbf61"}
+{"t":"2026-12-14T10:43:12.074Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","input":{},"id":"toolu_012k1N5hEnHeuo4rLbFK4qTf"}
+{"t":"2026-12-14T10:43:12.078Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","id":"toolu_012k1N5hEnHeuo4rLbFK4qTf"}
+{"t":"2026-12-14T10:43:12.209Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_deal","input":{"id":"D-101"},"id":"toolu_01CQSZcNa6NWSDJJWpgGQNX3"}
+{"t":"2026-12-14T10:43:12.218Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_deal","id":"toolu_01CQSZcNa6NWSDJJWpgGQNX3"}
+{"t":"2026-12-14T10:43:12.560Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"compliance-checker","task":"Check D-105 draft"},"id":"toolu_01EBAdj1Xs1X36m8RBj1vWa8"}
+{"t":"2026-12-14T10:43:12.567Z","event":"specialist_start","agent":"compliance-checker","agent_id":"a5e3c690e33d01e3d"}
+{"t":"2026-12-14T10:43:13.879Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","input":{},"id":"toolu_01YDTaXwLpLHttuZpyV8bx12"}
+{"t":"2026-12-14T10:43:13.886Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","id":"toolu_01YDTaXwLpLHttuZpyV8bx12"}
+{"t":"2026-12-14T10:43:14.069Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_deal","input":{"id":"D-105"},"id":"toolu_01RnEFHfNswUrFe1UmMCWzaM"}
+{"t":"2026-12-14T10:43:14.076Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_deal","id":"toolu_01RnEFHfNswUrFe1UmMCWzaM"}
+{"t":"2026-12-14T10:43:19.621Z","event":"specialist_stop","agent":"compliance-checker","agent_id":"a5ed40c7a65837112"}
+{"t":"2026-12-14T10:43:19.624Z","event":"specialist_usage","task_id":"a5ed40c7a65837112","status":"completed","usage":{"total_tokens":8297,"tool_uses":2,"duration_ms":13048}}
+{"t":"2026-12-14T10:43:19.626Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01X58Qk6AYmDmD2mJz2qwmR3"}
+{"t":"2026-12-14T10:43:20.886Z","event":"specialist_stop","agent":"compliance-checker","agent_id":"a5e3c690e33d01e3d"}
+{"t":"2026-12-14T10:43:20.889Z","event":"specialist_usage","task_id":"a5e3c690e33d01e3d","status":"completed","usage":{"total_tokens":7634,"tool_uses":2,"duration_ms":8326}}
+{"t":"2026-12-14T10:43:20.891Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01EBAdj1Xs1X36m8RBj1vWa8"}
+{"t":"2026-12-14T10:43:21.055Z","event":"specialist_stop","agent":"compliance-checker","agent_id":"a63a45ef60e34cba7"}
+{"t":"2026-12-14T10:43:21.057Z","event":"specialist_usage","task_id":"a63a45ef60e34cba7","status":"completed","usage":{"total_tokens":8324,"tool_uses":2,"duration_ms":12830}}
+{"t":"2026-12-14T10:43:21.066Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01SLpcZ4pj4xiFj3K8ouR8Ao"}
+{"t":"2026-12-14T10:43:23.342Z","event":"specialist_stop","agent":"compliance-checker","agent_id":"a5e8198d7470226b0"}
+{"t":"2026-12-14T10:43:23.345Z","event":"specialist_usage","task_id":"a5e8198d7470226b0","status":"completed","usage":{"total_tokens":8288,"tool_uses":2,"duration_ms":13772}}
+{"t":"2026-12-14T10:43:23.346Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01RXcc89rD6DE2kbMHtntHYf"}
+{"t":"2026-12-14T10:43:26.621Z","event":"specialist_stop","agent":"compliance-checker","agent_id":"a2739e839c0bbbf61"}
+{"t":"2026-12-14T10:43:26.623Z","event":"specialist_usage","task_id":"a2739e839c0bbbf61","status":"completed","usage":{"total_tokens":8491,"tool_uses":2,"duration_ms":15600}}
+{"t":"2026-12-14T10:43:26.625Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01Fff5tcMu9ZTjsM3CaAcR5v"}
+{"t":"2026-12-14T10:43:30.176Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"follow-up-writer","task":"Redraft D-105 follow-up"},"id":"toolu_01XPYUuPpV66LGJ8XpwP5kKH"}
+{"t":"2026-12-14T10:43:30.181Z","event":"specialist_start","agent":"follow-up-writer","agent_id":"a9efc2264ec1d1dfd"}
+{"t":"2026-12-14T10:43:31.416Z","event":"tool_call","agent":"follow-up-writer","tool":"mcp__crm__get_deal","input":{"id":"D-105"},"id":"toolu_015Km3guum42bEmo1ZNSeVpe"}
+{"t":"2026-12-14T10:43:31.422Z","event":"tool_done","agent":"follow-up-writer","tool":"mcp__crm__get_deal","id":"toolu_015Km3guum42bEmo1ZNSeVpe"}
+{"t":"2026-12-14T10:43:35.829Z","event":"specialist_stop","agent":"follow-up-writer","agent_id":"a9efc2264ec1d1dfd"}
+{"t":"2026-12-14T10:43:35.832Z","event":"specialist_usage","task_id":"a9efc2264ec1d1dfd","status":"completed","usage":{"total_tokens":10839,"tool_uses":1,"duration_ms":5654}}
+{"t":"2026-12-14T10:43:35.834Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01XPYUuPpV66LGJ8XpwP5kKH"}
+{"t":"2026-12-14T10:43:38.094Z","event":"tool_call","agent":"head-of-staff","tool":"Agent","input":{"to":"compliance-checker","task":"Recheck D-105 draft"},"id":"toolu_01ABWdA7wF6xyHgTfh76TseK"}
+{"t":"2026-12-14T10:43:38.099Z","event":"specialist_start","agent":"compliance-checker","agent_id":"a81577885973b03ba"}
+{"t":"2026-12-14T10:43:39.283Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","input":{},"id":"toolu_01PfVhXnLipMbUc4QqS2CcJs"}
+{"t":"2026-12-14T10:43:39.294Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_message_rules","id":"toolu_01PfVhXnLipMbUc4QqS2CcJs"}
+{"t":"2026-12-14T10:43:39.383Z","event":"tool_call","agent":"compliance-checker","tool":"mcp__crm__get_deal","input":{"id":"D-105"},"id":"toolu_014CX6GzKFa5kCxebXDsRMA5"}
+{"t":"2026-12-14T10:43:39.388Z","event":"tool_done","agent":"compliance-checker","tool":"mcp__crm__get_deal","id":"toolu_014CX6GzKFa5kCxebXDsRMA5"}
+{"t":"2026-12-14T10:43:48.593Z","event":"specialist_stop","agent":"compliance-checker","agent_id":"a81577885973b03ba"}
+{"t":"2026-12-14T10:43:48.596Z","event":"specialist_usage","task_id":"a81577885973b03ba","status":"completed","usage":{"total_tokens":7758,"tool_uses":2,"duration_ms":10500}}
+{"t":"2026-12-14T10:43:48.598Z","event":"tool_done","agent":"head-of-staff","tool":"Agent","id":"toolu_01ABWdA7wF6xyHgTfh76TseK"}
+{"t":"2026-12-14T10:43:50.720Z","event":"tool_call","agent":"head-of-staff","tool":"mcp__crm__send_followup","input":{"deal_id":"D-108","channel":"sms","body_chars":288},"id":"toolu_015AH6TzzhZq9SC9yzjY8kSH"}
+{"t":"2026-12-14T10:51:46.385Z","event":"approval","tool":"mcp__crm__send_followup","deal_id":"D-108","decision":"approved","by":"person at the terminal"}
+{"t":"2026-12-14T10:51:46.496Z","event":"tool_done","agent":"head-of-staff","tool":"mcp__crm__send_followup","id":"toolu_015AH6TzzhZq9SC9yzjY8kSH"}
+{"t":"2026-12-14T10:51:46.522Z","event":"tool_call","agent":"head-of-staff","tool":"mcp__crm__send_followup","input":{"deal_id":"D-103","channel":"email","body_chars":376},"id":"toolu_01EaFNnHp3jdG8z95CVkRZTN"}
+{"t":"2026-12-14T10:51:56.435Z","event":"approval","tool":"mcp__crm__send_followup","deal_id":"D-103","decision":"approved","by":"person at the terminal"}
+{"t":"2026-12-14T10:51:56.444Z","event":"tool_done","agent":"head-of-staff","tool":"mcp__crm__send_followup","id":"toolu_01EaFNnHp3jdG8z95CVkRZTN"}
+{"t":"2026-12-14T10:51:56.447Z","event":"tool_call","agent":"head-of-staff","tool":"mcp__crm__send_followup","input":{"deal_id":"D-102","channel":"sms","body_chars":265},"id":"toolu_01RwMxnWwt1H7aptM7iRqo3e"}
+{"t":"2026-12-14T10:51:58.728Z","event":"approval","tool":"mcp__crm__send_followup","deal_id":"D-102","decision":"approved","by":"person at the terminal"}
+{"t":"2026-12-14T10:51:58.738Z","event":"tool_done","agent":"head-of-staff","tool":"mcp__crm__send_followup","id":"toolu_01RwMxnWwt1H7aptM7iRqo3e"}
+{"t":"2026-12-14T10:51:58.740Z","event":"tool_call","agent":"head-of-staff","tool":"mcp__crm__send_followup","input":{"deal_id":"D-101","channel":"email","body_chars":293},"id":"toolu_01Afart6wZcyu9fSh1K3ySn4"}
+{"t":"2026-12-14T10:52:12.868Z","event":"approval","tool":"mcp__crm__send_followup","deal_id":"D-101","decision":"approved","by":"person at the terminal"}
+{"t":"2026-12-14T10:52:12.877Z","event":"tool_done","agent":"head-of-staff","tool":"mcp__crm__send_followup","id":"toolu_01Afart6wZcyu9fSh1K3ySn4"}
+{"t":"2026-12-14T10:52:12.880Z","event":"tool_call","agent":"head-of-staff","tool":"mcp__crm__send_followup","input":{"deal_id":"D-105","channel":"email","body_chars":336},"id":"toolu_01FnMSdmoErFgtBttP7XLNjg"}
+{"t":"2026-12-14T10:52:17.099Z","event":"approval","tool":"mcp__crm__send_followup","deal_id":"D-105","decision":"approved","by":"person at the terminal"}
+{"t":"2026-12-14T10:52:17.106Z","event":"tool_done","agent":"head-of-staff","tool":"mcp__crm__send_followup","id":"toolu_01FnMSdmoErFgtBttP7XLNjg"}
+{"t":"2026-12-14T10:52:23.611Z","event":"tool_call","agent":"head-of-staff","tool":"mcp__crm__save_briefing","input":{"chars":1423},"id":"toolu_01VjsBkRJ4d1wCiYcvn67MCP"}
+{"t":"2026-12-14T10:52:23.618Z","event":"tool_done","agent":"head-of-staff","tool":"mcp__crm__save_briefing","id":"toolu_01VjsBkRJ4d1wCiYcvn67MCP"}
+{"t":"2026-12-14T10:52:25.122Z","event":"run_end","subtype":"success","is_error":false,"num_turns":20,"duration_ms":604759,"total_cost_usd":0.5017037500000001,"models":{"claude-haiku-5-5":{"cost_usd":0.00411755,"input_tokens":1225,"output_tokens":5536,"cache_read_tokens":14655},"claude-sonnet-5-5":{"cost_usd":0.4975862000000001,"input_tokens":64,"output_tokens":19895,"cache_read_tokens":244262}},"permission_denials":[],"final":"5 follow-ups sent (sample data: written to the outbox, not delivered), 0 declined, 0 left for the broker."}

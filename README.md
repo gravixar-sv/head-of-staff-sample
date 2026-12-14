@@ -21,6 +21,23 @@ The sample pipeline has eight deals. They were chosen to test judgement, not jus
 - a decline that the client hasn't been told about,
 - a client contacted yesterday who shouldn't be chased yet.
 
+## The run of 14 December 2026
+
+[`runs/2026-12-14/`](runs/2026-12-14/) holds one real run, with me approving at the terminal:
+- [`trace.md`](runs/2026-12-14/trace.md): every hand-off, tool call and approval, in order, and the cost by model.
+- [`briefing.md`](runs/2026-12-14/briefing.md): the page the founder gets.
+- [`outbox.json`](runs/2026-12-14/outbox.json): the messages as sent.
+- [`activity-log.jsonl`](runs/2026-12-14/activity-log.jsonl): the raw activity log the trace is built from.
+
+What happened:
+- **The plan.** The Head of Staff handed the pipeline to the analyst, then drafted five follow-ups in parallel and had each one checked.
+- **One rewrite.** One draft (D-105) failed the compliance check, went back to the writer once and passed on the second check.
+- **Approvals.** Each of the five sends waited for my yes, and I approved all five.
+- **What it left alone.** It did not message the client whose loan was declined; it put him on the broker's call list. It did not chase the client contacted on Friday.
+- **Cost.** 20 of 40 turns and $0.50 of the $2 budget (the SDK's estimate). The agents' work took about 98 seconds; the rest of the 10 minutes was the run waiting for me to approve.
+
+An earlier test run, with no one approving, caught two mistakes in the sample before this one: dates on the wrong weekdays, and a draft that called documents "overdue". Both are fixed in the commit history.
+
 ## The guardrails
 
 | Guardrail | How |

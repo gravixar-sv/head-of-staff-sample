@@ -1,0 +1,45 @@
+[
+  {
+    "at": "2026-12-14T10:51:46.465Z",
+    "to": "0400 000 108",
+    "client": "Ellie Moore",
+    "deal_id": "D-108",
+    "channel": "sms",
+    "body": "Hi Ellie, I can't guarantee your car loan settles tomorrow (Tue 15 Dec), though that's the due date. Please text me your Wednesday pickup time, and don't lock it in until I confirm settlement. I'll check with the lender today and update you.\nAlex, Northside Finance. Reply STOP to opt out"
+  },
+  {
+    "at": "2026-12-14T10:51:56.441Z",
+    "to": "whitfields@example.com",
+    "client": "Tom and Lea Whitfield",
+    "deal_id": "D-103",
+    "channel": "email",
+    "subject": "Insurance certificate for your caravan",
+    "body": "Hi Tom and Lea,\n\nI'm writing to ask for the insurance certificate for your caravan, which is still outstanding on your caravan loan.\n\nCould you please reply to this email with a copy attached? Settlement is due on Friday 18 December, and the lender won't settle without the certificate.\n\nOnce I have it, I'll send it to the lender the same day.\n\nThanks, Alex\nNorthside Finance"
+  },
+  {
+    "at": "2026-12-14T10:51:58.735Z",
+    "to": "0400 000 102",
+    "client": "Priya Nair",
+    "deal_id": "D-102",
+    "channel": "sms",
+    "body": "Hi Priya, Lender A needs one more document for your personal loan. Could you text me photos of all pages of your 90-day bank statement for your everyday account? Once I have it, I'll send it to the lender the same day.\nAlex, Northside Finance. Reply STOP to opt out"
+  },
+  {
+    "at": "2026-12-14T10:52:12.873Z",
+    "to": "sam.carter@example.com",
+    "client": "Sam Carter",
+    "deal_id": "D-101",
+    "channel": "email",
+    "subject": "Your payslips and driver licence for your car loan",
+    "body": "Hi Sam,\n\nI'm writing to get the last documents we need from you for your car loan.\n\nCould you reply to this email with your last two payslips and a photo of the back of your driver licence?\n\nOnce I have them, I'll check them over and let you know the next step.\n\nThanks, Alex\nNorthside Finance"
+  },
+  {
+    "at": "2026-12-14T10:52:17.103Z",
+    "to": "jack@obrien-electrical.example.com",
+    "client": "Jack O'Brien",
+    "deal_id": "D-105",
+    "channel": "email",
+    "subject": "Your ute and tools finance options",
+    "body": "Hi Jack,\n\nI'm writing about the finance options for your ute and tools, which we said we'd come back to you with and haven't yet. Sorry about that.\n\nTo start, could you reply to this email with the quote for the ute?\n\nOnce I have it, I'll start working on your options and let you know what else we need.\n\nThanks, Alex\nNorthside Finance"
+  }
+]
