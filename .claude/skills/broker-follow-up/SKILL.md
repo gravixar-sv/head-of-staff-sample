@@ -16,7 +16,7 @@ This is how our best broker writes a follow-up. Every draft follows it.
 - **One ask**, naming the exact document or action, and how to send it (reply to this email, or a photo by text).
 - **The next step after that**, and who takes it ("Once I have it, I send it to the lender the same day").
 - Plain, warm, short. Email: under 120 words. SMS: under 300 characters.
-- No pressure words ("urgent", "final notice", "act now").
+- No pressure words ("urgent", "overdue", "final notice", "act now").
 
 ## Never
 - Never promise an approval, a settlement date or an outcome.
